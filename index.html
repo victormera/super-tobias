@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Jogos do Tobias</title>
+
+  <!-- PWA / iPad Tela Cheia -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Tobias" />
+  <meta name="theme-color" content="#FF9F1C" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icon-180.png" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="btn-back" class="back-btn hidden" aria-label="Voltar ao menu de jogos">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        <span>Voltar</span>
+      </button>
+    </div>
+    <div class="brand" id="header-title">Super Tobias</div>
+    <div class="topbar-right">
+      <div class="stars-pill" aria-label="Estrelas">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="#FF9F1C"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.7 5.8,21 7,14.1 2,9.3 8.9,8.3"/></svg><span id="stars-count">0</span>
+      </div>
+      <button id="btn-mute" class="icon-btn" aria-label="Som"></button>
+    </div>
+  </header>
+
+  <main id="screen-home" class="screen active">
+    <div class="home-header">
+      <div class="home-welcome">Escolha sua missão, Tobias!</div>
+      <div class="home-count" id="games-count">4 missões</div>
+    </div>
+    <div id="home-grid" class="home-grid"></div>
+  </main>
+
+  <main id="screen-game" class="screen">
+    <div id="stage-bar" class="stage-bar"></div>
+    <div id="game-area" class="game-area"></div>
+  </main>
+
+  <div id="win-overlay" class="win-overlay">
+    <div class="win-card">
+      <div class="win-emoji" id="win-emoji">🎉</div>
+      <div class="win-title" id="win-title">Muito bem, Tobias!</div>
+      <div class="win-actions">
+        <button id="btn-win-home" class="big-btn home">🏠 Menu</button>
+        <button id="btn-next" class="big-btn next">➡️ Próximo</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="confetti-layer" class="confetti-layer"></div>
+
+  <script src="sound.js"></script>
+  <script src="art.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
