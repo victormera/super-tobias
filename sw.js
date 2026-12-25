@@ -3,7 +3,7 @@
  * Criado com Google Antigravity
  * Motor utilizado nesta atualização/publicação: Gemini Helium (Medium)
  */
-const CACHE_NAME = 'jogo-tobias-v6';
+const CACHE_NAME = 'jogo-tobias-v7';
 const ASSETS = [
   './',
   './index.html',
