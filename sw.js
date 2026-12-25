@@ -1,3 +1,8 @@
+/*
+ * Super Tobias (Jogos do Tobias) — Service Worker (cache offline)
+ * Criado com Google Antigravity
+ * Motor utilizado nesta atualização/publicação: Gemini Helium (Medium)
+ */
 const CACHE_NAME = 'jogo-tobias-v6';
 const ASSETS = [
   './',

@@ -1,3 +1,8 @@
+/*
+ * Super Tobias (Jogos do Tobias) — Ilustrações SVG vetoriais (100% offline)
+ * Criado com Google Antigravity
+ * Motor utilizado nesta atualização/publicação: Gemini Helium (Medium)
+ */
 // Ilustrações SVG vetoriais embutidas (100% offline e super nítidas no iPad)
 window.TobiasArt = (() => {
   const scenes = [

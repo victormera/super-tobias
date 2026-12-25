@@ -1,3 +1,8 @@
+/*
+ * Super Tobias (Jogos do Tobias) — Efeitos sonoros (Web Audio API)
+ * Criado com Google Antigravity
+ * Motor utilizado nesta atualização/publicação: Gemini Helium (Medium)
+ */
 // Sons suaves via Web Audio API (100% offline, sem arquivos externos)
 window.SoundFX = (() => {
   let ctx = null;

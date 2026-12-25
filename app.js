@@ -1,3 +1,8 @@
+/*
+ * Super Tobias (Jogos do Tobias) — Lógica dos jogos e dashboard
+ * Criado com Google Antigravity
+ * Motor utilizado nesta atualização/publicação: Gemini Helium (Medium)
+ */
 (() => {
   const { scenes, icons, shapeSvg } = window.TobiasArt;
   const SFX = window.SoundFX;
