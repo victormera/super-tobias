@@ -824,3 +824,217 @@ body {
     height: 132px;
   }
 }
+
+/* Celular (iPhone / telas estreitas) */
+@media (max-width: 640px) {
+  .topbar {
+    height: auto;
+    min-height: 58px;
+    padding: 8px 12px;
+    gap: 8px;
+  }
+  .topbar-left, .topbar-right {
+    min-width: auto;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .brand {
+    flex: 1;
+    min-width: 0;
+    font-size: clamp(16px, 4.4vw, 20px);
+    line-height: 1.15;
+    justify-content: center;
+    letter-spacing: -0.3px;
+  }
+  .back-btn {
+    height: 42px;
+    padding: 0 12px 0 8px;
+    font-size: 16px;
+    gap: 2px;
+  }
+  .back-btn svg {
+    width: 20px;
+    height: 20px;
+  }
+  .stars-pill {
+    height: 40px;
+    padding: 0 10px;
+    font-size: 17px;
+    gap: 4px;
+    border-width: 2px;
+  }
+  .stars-pill svg {
+    width: 18px;
+    height: 18px;
+  }
+  .icon-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+  }
+  .icon-btn svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .screen {
+    padding: 6px 12px 14px;
+  }
+  .stage-bar {
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .prompt-badge {
+    padding: 7px 14px;
+    font-size: 16px;
+    text-align: center;
+  }
+  .level-pills {
+    padding: 4px;
+    gap: 4px;
+  }
+  .pill-btn {
+    padding: 7px 12px;
+    font-size: 14px;
+  }
+  .game-area {
+    border-radius: 26px;
+    padding: 12px;
+  }
+
+  /* Home */
+  .home-header {
+    margin-bottom: 8px;
+    padding: 2px 2px 0;
+  }
+  .home-welcome {
+    font-size: 16px;
+  }
+  .home-count {
+    font-size: 13px;
+    padding: 4px 10px;
+    white-space: nowrap;
+  }
+  .home-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: minmax(170px, 1fr);
+    gap: 12px;
+  }
+  .game-card {
+    border-radius: 24px;
+    padding: 14px 10px;
+    gap: 6px;
+  }
+  .game-card .card-emoji {
+    width: 68px;
+    height: 68px;
+    border-radius: 18px;
+  }
+  .game-card .card-emoji svg {
+    width: 48px;
+    height: 48px;
+  }
+  .game-card .card-title {
+    font-size: 19px;
+  }
+  .game-card .card-subtitle {
+    font-size: 13px;
+  }
+  .card-badge {
+    font-size: 13px;
+    padding: 4px 10px;
+  }
+
+  /* Complete a Sequência */
+  .pattern-layout {
+    gap: 18px;
+  }
+  .pattern-track {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-items: center;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 24px;
+    border-width: 4px;
+  }
+  .pattern-cell {
+    width: 100%;
+    max-width: 92px;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    border-radius: 18px;
+    padding: 10px;
+    border-width: 3px;
+  }
+  .pattern-cell.blank {
+    font-size: 38px;
+    border-width: 4px;
+  }
+  .pattern-choices {
+    width: 100%;
+    gap: 12px;
+  }
+  .choice-btn {
+    flex: 1;
+    max-width: 112px;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    border-radius: 22px;
+    border-width: 4px;
+    padding: 12px;
+  }
+
+  /* Sombra do Herói */
+  .shadow-layout {
+    gap: 16px;
+  }
+  .shadow-row {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .shadow-target, .shadow-piece {
+    width: clamp(74px, 21vw, 110px);
+    height: clamp(74px, 21vw, 110px);
+    border-radius: 20px;
+    padding: 10px;
+    border-width: 4px;
+  }
+
+  /* Formas e Tamanhos */
+  .shapes-layout {
+    gap: 16px;
+  }
+  .shapes-slots, .shapes-tray {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .shape-slot, .shape-piece {
+    width: clamp(78px, 26vw, 116px);
+    height: clamp(78px, 26vw, 116px);
+    border-radius: 20px;
+    padding: 10px;
+    border-width: 4px;
+  }
+
+  /* Vitória */
+  .win-card {
+    padding: 24px 22px;
+    border-radius: 30px;
+  }
+  .win-emoji {
+    font-size: 60px;
+  }
+  .win-title {
+    font-size: 28px;
+  }
+  .win-actions {
+    gap: 10px;
+  }
+  .big-btn {
+    padding: 13px 20px;
+    font-size: 19px;
+    border-radius: 18px;
+  }
+}
